@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\small
+\begin{tabular}{lrllllll}
+\toprule
+dataset & k & cost Random & cost k-means++$^\dagger$ & cost k-means||$^\dagger$ & ms Random & ms k-means++ & ms k-means|| \\
+\midrule
+covtype & 10 & 2.028e+06 & 2.023e+06 & \textbf{2.018e+06} & \textbf{151.5} & 154.1 & 170.1 \\
+covtype & 25 & 1.451e+06 & 1.3e+06 & \textbf{1.284e+06} & 355 & 349.1 & \textbf{345.6} \\
+covtype & 50 & 8.524e+05 & 5.312e+05 & \textbf{4.767e+05} & 1055 & 983.6 & \textbf{914} \\
+mnist & 10 & 2.755e+06 & 2.775e+06 & \textbf{2.752e+06} & \textbf{679.9} & 695.3 & 729 \\
+mnist & 25 & 2.465e+06 & 2.473e+06 & \textbf{2.457e+06} & 1756 & 1528 & \textbf{1508} \\
+mnist & 50 & 2.19e+06 & \textbf{2.159e+06} & 2.171e+06 & 3774 & \textbf{3417} & 3804 \\
+norm25 & 10 & 1.532e+09 & \textbf{1.338e+09} & 1.385e+09 & \textbf{4.576} & 5.005 & 5.599 \\
+norm25 & 25 & 4.126e+08 & \textbf{1.491e+05} & 4.16e+07 & \textbf{7.812} & 7.907 & 10.22 \\
+norm25 & 50 & 6.419e+07 & \textbf{1.414e+05} & 1.415e+05 & \textbf{18.02} & 58.16 & 64.02 \\
+satimage & 10 & 3.89e+04 & 3.849e+04 & \textbf{3.789e+04} & 35.34 & \textbf{23.25} & 35.35 \\
+satimage & 25 & 2.687e+04 & 2.647e+04 & \textbf{2.646e+04} & 104.1 & \textbf{80.02} & 91.53 \\
+satimage & 50 & 2.109e+04 & 2.042e+04 & \textbf{2.034e+04} & \textbf{162.9} & 179.1 & 163.7 \\
+synth\_overlap & 10 & 2.077e+05 & \textbf{2.074e+05} & 2.075e+05 & 99.5 & \textbf{93.11} & 93.65 \\
+synth\_overlap & 25 & 1.77e+05 & \textbf{1.769e+05} & 1.77e+05 & \textbf{210.4} & 229 & 218.5 \\
+synth\_overlap & 50 & 1.566e+05 & \textbf{1.565e+05} & 1.566e+05 & 368.9 & \textbf{332.6} & 342.5 \\
+synth\_separated & 10 & 9.258e+04 & \textbf{9e+04} & 9.226e+04 & 13.13 & \textbf{12.92} & 16.01 \\
+synth\_separated & 25 & 1.441e+04 & 5113 & \textbf{5111} & \textbf{37.39} & 56.56 & 56.51 \\
+synth\_separated & 50 & 4641 & 4615 & \textbf{4604} & \textbf{175.9} & 197.3 & 196.5 \\
+synth\_test & 10 & 1.983e+06 & \textbf{1.977e+06} & 1.978e+06 & \textbf{199.7} & 223.7 & 235.4 \\
+synth\_test & 25 & 1.475e+06 & \textbf{1.467e+06} & 1.475e+06 & \textbf{274.3} & 322.4 & 333.2 \\
+synth\_test & 50 & 9.849e+05 & 9.179e+05 & \textbf{8.989e+05} & \textbf{403.9} & 435.5 & 478.5 \\
+\bottomrule
+\end{tabular}
+\caption{Median final cost (SSE) and median total time (ms) over seeds; best per row in bold. $\dagger$: significantly lower than Random across instances (Wilcoxon signed-rank, $p<0.05$, Table~\ref{tab:wilcoxon}).}\label{tab:main}\end{table}

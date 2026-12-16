@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\small
+\begin{tabular}{lllrrrrr}
+\toprule
+metric & A & B & n\_instances & median\_ratio\_A\_over\_B & A\_wins & p\_value & significant\_0\_05 \\
+\midrule
+final\_cost & k-means++ & Random & 21 & 0.9859 & 19 & 0.0008516 & True \\
+final\_cost & k-means|| & Random & 21 & 0.9911 & 19 & 1.812e-05 & True \\
+final\_cost & k-means|| & k-means++ & 21 & 0.9997 & 11 & 0.9729 & False \\
+seed\_cost & k-means++ & Random & 21 & 0.9411 & 13 & 0.1032 & False \\
+seed\_cost & k-means|| & Random & 21 & 0.8826 & 21 & 9.537e-07 & True \\
+seed\_cost & k-means|| & k-means++ & 21 & 0.947 & 20 & 0.0003538 & True \\
+iters & k-means++ & Random & 21 & 0.8902 & 15 & 0.0784 & False \\
+iters & k-means|| & Random & 21 & 0.9444 & 14 & 0.03922 & True \\
+iters & k-means|| & k-means++ & 21 & 1 & 8 & 0.9772 & False \\
+t\_seed & k-means++ & Random & 21 & 1802 & 0 & 9.537e-07 & True \\
+t\_seed & k-means|| & Random & 21 & 2733 & 0 & 9.537e-07 & True \\
+t\_seed & k-means|| & k-means++ & 21 & 1.643 & 0 & 9.537e-07 & True \\
+t\_total & k-means++ & Random & 21 & 1.018 & 9 & 0.8649 & False \\
+t\_total & k-means|| & Random & 21 & 1.072 & 6 & 0.1907 & False \\
+t\_total & k-means|| & k-means++ & 21 & 1.048 & 7 & 0.1571 & False \\
+dist\_seed & k-means++ & Random & 21 & NaN & 0 & 5.881e-05 & True \\
+dist\_seed & k-means|| & Random & 21 & NaN & 0 & 5.926e-05 & True \\
+dist\_seed & k-means|| & k-means++ & 21 & 1.601 & 0 & 5.926e-05 & True \\
+dist\_total & k-means++ & Random & 21 & 1 & 8 & 0.6359 & False \\
+dist\_total & k-means|| & Random & 21 & 1.076 & 7 & 0.2029 & False \\
+dist\_total & k-means|| & k-means++ & 21 & 1.04 & 5 & 0.04954 & True \\
+\bottomrule
+\end{tabular}
+\caption{Wilcoxon signed-rank tests over instances (ratio $<1$ favours A).}\label{tab:wilcoxon}\end{table}

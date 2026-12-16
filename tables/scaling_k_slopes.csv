@@ -1,0 +1,9 @@
+measure,init,x,measured_loglog_slope,theoretical_slope,theory
+t_seed,Random,k,0.541,1,O(kd) (+O(k^2) duplicate check)
+t_seed,k-means++,k,0.779,1,O(nkd)
+t_seed,k-means||,k,0.716,1,"O(r*l*n*d) = O(nkd) with r,l/k fixed"
+t_total,Random,k,0.89,1,O(nkd) per Lloyd iteration
+t_total,k-means++,k,1.001,1,O(nkd) per Lloyd iteration
+t_total,k-means||,k,0.89,1,O(nkd) per Lloyd iteration
+dist_seed,k-means++,k,1.0,1,O(nkd)
+dist_seed,k-means||,k,1.063,1,"O(r*l*n*d) = O(nkd) with r,l/k fixed"

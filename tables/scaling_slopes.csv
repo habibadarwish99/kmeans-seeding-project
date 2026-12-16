@@ -1,0 +1,9 @@
+measure,init,x,measured_loglog_slope,theoretical_slope,theory
+t_seed,Random,n,0.237,0,O(kd): no pass over the data
+t_seed,k-means++,n,1.116,1,O(nkd)
+t_seed,k-means||,n,1.118,1,"O(r*l*n*d) = O(nkd) with r,l/k fixed"
+t_total,Random,n,1.035,1,O(nkd) per Lloyd iteration
+t_total,k-means++,n,1.012,1,O(nkd) per Lloyd iteration
+t_total,k-means||,n,1.085,1,O(nkd) per Lloyd iteration
+dist_seed,k-means++,n,1.0,1,O(nkd)
+dist_seed,k-means||,n,0.968,1,"O(r*l*n*d) = O(nkd) with r,l/k fixed"

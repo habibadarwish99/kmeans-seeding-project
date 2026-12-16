@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\small
+\begin{tabular}{lrr}
+\toprule
+dataset & seed\_cost\_ratio\_wrand/wkpp & final\_cost\_ratio\_wrand/wkpp \\
+\midrule
+covtype & 1.548 & 1.492 \\
+mnist & 1.007 & 1.005 \\
+norm25 & 1.011 & 0.9989 \\
+satimage & 1.031 & 1.018 \\
+synth\_overlap & 0.9982 & 0.999 \\
+synth\_separated & 1.011 & 1.003 \\
+synth\_test & 1.032 & 1.057 \\
+\bottomrule
+\end{tabular}
+\caption{Ablation: replacing the weighted $k$-means++ recluster step of $k$-means$\|$ by weight-proportional sampling (ratio $>1$: worse without the $D^2$ step).}\label{tab:abl-recluster}\end{table}

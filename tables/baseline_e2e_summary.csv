@@ -1,0 +1,3 @@
+kind,n_instances,median_cost_ratio_cv_over_ours,p_value_cost
+e2e_pp,21,0.9967741850194589,0.0024824142456054688
+e2e_rand,21,1.1258120418324182,9.5367431640625e-07
